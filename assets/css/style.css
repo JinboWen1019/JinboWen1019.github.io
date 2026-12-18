@@ -502,6 +502,7 @@ html[data-theme="dark"] .theme-icon--sun { display: block; }
 .timeline h3 { margin: 3px 0 2px; font-size: calc(1.02rem + var(--font-bump)); }
 .timeline p { margin: 0; color: #5c5149; font-size: calc(0.94rem + var(--font-bump)); }
 .timeline small { color: var(--muted); font-size: calc(0.79rem + var(--font-bump)); }
+.education-details { display: flex; flex-wrap: wrap; gap: 0.125rem 0.875rem; }
 .institution-name {
   display: flex;
   align-items: center;
