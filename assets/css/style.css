@@ -357,7 +357,7 @@ html[data-theme="dark"] .theme-icon--sun { display: block; }
 .research-topics li::marker { color: #75635c; }
 .research-topics li span { margin-left: 5px; font-size: 0.9em; }
 .research-overview {
-  width: min(68%, 600px);
+  width: min(78%, 690px);
   margin: 28px auto 0;
   background: var(--paper);
 }
@@ -883,7 +883,7 @@ html[data-theme="dark"] .contact-icon { filter: brightness(0) saturate(100%) inv
   .profile-location { font-size: calc(0.73rem + var(--font-bump)); }
   .contact-list { row-gap: 14px; }
   .contact-list a { gap: 5px; font-size: calc(0.78rem + var(--font-bump)); }
-  .research-overview { width: 92%; }
+  .research-overview { width: 96%; }
   .section-more { display: none; }
   .news-list { padding: 5px 14px; }
   .news-list article { grid-template-columns: 28px 58px 1fr; gap: 8px; }
